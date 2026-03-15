@@ -23,8 +23,7 @@ The robot includes:
 
 Frame structure:
 
-<img width="1688" height="317" alt="image" src="https://github.com/user-attachments/assets/8940984d-54a2-4811-a161-7b5f91826740" />
-
+<img width="1373" height="593" alt="image" src="https://github.com/user-attachments/assets/4d71c7f3-62a7-4fc6-b1ef-5da8667693fb" />
 ---
 
 # View Robot Model
