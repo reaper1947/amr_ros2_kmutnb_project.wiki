@@ -2,17 +2,7 @@
 
 The coordinate frames used in the system are organized as follows:
 
-```bash
-map
-│
-└── odom
-    │
-    └── base_link
-        ├── left_wheel_link
-        ├── right_wheel_link
-        └── lidar_link
-
-```
+<img width="1373" height="593" alt="image" src="https://github.com/user-attachments/assets/6bb9c575-ba8d-4dde-98cf-978df25bdc79" />
 
 ## Frame Sources
 
