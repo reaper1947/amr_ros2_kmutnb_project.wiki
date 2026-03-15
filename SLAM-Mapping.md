@@ -14,7 +14,11 @@ slam_toolbox
 ros2 launch robot_kmutnb online_async_launch.py
 ```
 
+and then open rviz2 and use config on /config/run.rviz
+
 # Step 2 Move Robot
+
+run this command and then move the robot around.
 
 ```bash
 ros2 run teleop_twist_keyboard teleop_twist_keyboard
