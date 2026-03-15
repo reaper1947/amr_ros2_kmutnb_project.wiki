@@ -3,7 +3,7 @@
 The robot system integrates several ROS2 components to enable simulation, mapping, localization, and navigation.
 
 System workflow:
-
+```bash
 Navigation2
 ↓
 cmd_vel
@@ -19,8 +19,7 @@ Sensors (LiDAR + Odometry)
 SLAM / Localization
 ↓
 Map + Robot Pose
-
----
+```
 
 ## Main Subsystems
 
