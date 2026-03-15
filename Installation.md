@@ -20,3 +20,12 @@ colcon build
 ```bash
 source install/setup.bash
 ```
+## Required ROS2 Packages
+
+```bash
+sudo apt install ros-humble-gazebo-ros-pkgs
+sudo apt install ros-humble-navigation2
+sudo apt install ros-humble-nav2-bringup
+sudo apt install ros-humble-slam-toolbox
+sudo apt install ros-humble-teleop-twist-keyboard
+```
