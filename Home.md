@@ -21,7 +21,7 @@ robot_kmutnb
 # System Architecture
 
 The robot system follows the pipeline below.
-
+```bash
 Navigation2
 │
 │ publish velocity command
@@ -45,7 +45,7 @@ SLAM / Localization
 │
 ▼
 Map + Robot Pose
-
+```
 ---
 
 # Package Structure
