@@ -1,6 +1,7 @@
 # TF Tree
 
 The coordinate frames used in the system are organized as follows:
+
 ```bash
 map
 │
@@ -11,7 +12,7 @@ map
         ├── right_wheel_link
         └── lidar_link
 
----
+```
 
 ## Frame Sources
 
