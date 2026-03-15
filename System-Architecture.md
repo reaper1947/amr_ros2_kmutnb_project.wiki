@@ -1,6 +1,3 @@
-
-
-```markdown
 # System Architecture
 
 The robot system integrates several ROS2 components to enable simulation, mapping, localization, and navigation.
