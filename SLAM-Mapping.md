@@ -8,13 +8,34 @@ slam_toolbox
 
 ---
 
-## Start SLAM
+# Step 1 Launch SLAM
 
+```bash
 ros2 launch robot_kmutnb online_async_launch.py
-
-The robot will use LiDAR data to construct a map.
-
 ---
+
+# Step 2 Move Robot
+
+```bash
+ros2 run teleop_twist_keyboard teleop_twist_keyboard
+```
+
+# Step 3 Check Map Topic
+
+```bash
+ros2 topic echo /map
+```
+
+# Step 4 Save Map
+
+```bash
+ros2 run nav2_map_server map_saver_cli -f my_map
+```
+Generated files:
+```bash
+my_map.pgm
+my_map.yaml
+```
 
 ## Topics
 
