@@ -51,6 +51,7 @@ ros2 launch robot_kmutnb launch_sim.launch.py
 ```bash
 ros2 node list
 ```
+
 Example output:
 
 ``bash
