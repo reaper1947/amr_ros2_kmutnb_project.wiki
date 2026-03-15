@@ -9,9 +9,14 @@ cd ~/ros2_ws/src
 git clone https://github.com/your_repo/robot_kmutnb.git
 ```
 
-Build the Workspace
-cd ~/ros2_ws
+## Build the Workspace
 
 ```bash
+cd ~/ros2_ws
 colcon build
+```
+## Source the Workspace
+
+```bash
+source install/setup.bash
 ```
