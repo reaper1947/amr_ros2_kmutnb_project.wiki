@@ -30,3 +30,19 @@ Example worlds include:
 
 empty.world  
 test_arena.world
+
+---
+
+```markdown
+# Running the Robot Simulation
+
+This simulation uses Gazebo.
+
+---
+
+# Step 1 Launch Simulation
+
+Open terminal.
+
+```bash
+ros2 launch robot_kmutnb launch_sim.launch.py
