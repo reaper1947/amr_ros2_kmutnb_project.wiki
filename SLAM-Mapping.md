@@ -12,7 +12,7 @@ slam_toolbox
 
 ```bash
 ros2 launch robot_kmutnb online_async_launch.py
----
+```
 
 # Step 2 Move Robot
 
