@@ -52,7 +52,7 @@ ros2 launch robot_kmutnb launch_sim.launch.py
 ros2 node list
 ```
 
-Example output:
+Example output
 
 ``bash
 /controller_manager
