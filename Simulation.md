@@ -66,6 +66,3 @@ Example output
 ```bash
 ros2 topic list
 ```
-# Step 4 Check Topics
-
-```bash
