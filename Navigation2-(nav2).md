@@ -50,7 +50,10 @@ amcl
 Select:
 
 2D Goal Pose
+<img width="103" height="46" alt="image" src="https://github.com/user-attachments/assets/89e78b06-30ba-4482-9fb2-6452f7483a77" />
+
 
 Click the destination on the map.
 
 The robot will plan a path and move automatically.
+<img width="435" height="206" alt="image" src="https://github.com/user-attachments/assets/331ccf76-1d6c-4e08-9775-7e6575a469a2" />
