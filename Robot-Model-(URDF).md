@@ -33,8 +33,8 @@ Run robot_state_publisher and rviz2 at /config/robot.rviz
 ```bash
 ros2 launch robot_kmutnb rsp.launch.py
 ```
-<img width="1858" height="1018" alt="image" src="https://github.com/user-attachments/assets/d8a0bdfa-a6d9-4d46-858f-34f4217c4b62" />
-<img width="1858" height="1018" alt="image" src="https://github.com/user-attachments/assets/88a45dea-6099-427c-b7fd-07f44a586a39" />
+<img width="1688" height="317" alt="image" src="https://github.com/user-attachments/assets/d8a0bdfa-a6d9-4d46-858f-34f4217c4b62" />
+<img width="1688" height="317" alt="image" src="https://github.com/user-attachments/assets/88a45dea-6099-427c-b7fd-07f44a586a39" />
 
 
 ## Sensor
