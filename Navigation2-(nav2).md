@@ -56,4 +56,5 @@ Select:
 Click the destination on the map.
 
 The robot will plan a path and move automatically.
+
 <img width="435" height="206" alt="image" src="https://github.com/user-attachments/assets/331ccf76-1d6c-4e08-9775-7e6575a469a2" />
