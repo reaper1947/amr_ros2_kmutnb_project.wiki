@@ -17,16 +17,23 @@ The robot includes:
 - base_link
 - left_wheel
 - right_wheel
+- caster_wheel
+- imu_link
 - lidar_link
 
 Frame structure:
 
-base_link
-├── left_wheel_link
-├── right_wheel_link
-└── lidar_link
+<img width="1688" height="317" alt="image" src="https://github.com/user-attachments/assets/8940984d-54a2-4811-a161-7b5f91826740" />
 
 ---
+
+# View Robot Model
+
+Run robot_state_publisher and rviz2 at /config/robot.rviz
+```bash
+ros2 launch robot_kmutnb rsp.launch.py
+```
+
 
 ## Sensor
 
