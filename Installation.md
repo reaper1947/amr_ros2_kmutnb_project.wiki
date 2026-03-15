@@ -13,12 +13,13 @@ git clone https://github.com/your_repo/robot_kmutnb.git
 
 ```bash
 cd ~/ros2_ws
-colcon build
+colcon build --symlink-install
 ```
 ## Source the Workspace
 
 ```bash
-source install/setup.bash
+echo "source ~/ros2_ws/install/setup.bash" >> ~/.bashrc
+source ~/.bashrc
 ```
 ## Required ROS2 Packages
 
