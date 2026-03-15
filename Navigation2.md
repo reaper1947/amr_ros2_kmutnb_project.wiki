@@ -21,6 +21,7 @@ AMCL
 ---
 
 ## Navigation Process
+
 ```bash
 Goal Pose
 ↓
