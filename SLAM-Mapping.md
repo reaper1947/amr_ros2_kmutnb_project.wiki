@@ -28,6 +28,8 @@ ros2 topic echo /map
 
 # Step 4 Save Map
 
+After mapping is complete:
+
 ```bash
 ros2 run nav2_map_server map_saver_cli -f my_map
 ```
@@ -47,13 +49,3 @@ Important topics used by SLAM:
 
 ---
 
-## Saving the Map
-
-After mapping is complete:
-
-ros2 run nav2_map_server map_saver_cli -f my_map
-
-Generated files:
-
-my_map.pgm  
-my_map.yaml
