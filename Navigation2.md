@@ -1,5 +1,3 @@
-# Navigation2
-
 Navigation2 enables autonomous movement of the robot to a goal position.
 
 https://docs.nav2.org/
