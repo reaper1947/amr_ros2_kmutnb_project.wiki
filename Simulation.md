@@ -54,7 +54,7 @@ ros2 node list
 
 Example output
 
-``bash
+```bash
 /controller_manager
 /robot_state_publisher
 /gazebo
