@@ -33,3 +33,24 @@ cmd_vel
 ↓
 Robot movement
 ```
+
+# Navigation Nodes
+
+Navigation2 includes:
+```bash
+planner_server
+controller_server
+bt_navigator
+map_server
+amcl
+```
+
+# Send Goal
+
+Select:
+
+2D Goal Pose
+
+Click the destination on the map.
+
+The robot will plan a path and move automatically.
