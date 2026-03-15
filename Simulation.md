@@ -46,3 +46,22 @@ Open terminal.
 ```bash
 ros2 launch robot_kmutnb launch_sim.launch.py
 ```
+# Step 2 Check Running Nodes
+
+```bash
+ros2 node list
+```
+Example output:
+
+``bash
+/controller_manager
+/robot_state_publisher
+/gazebo
+/diff_drive_controller
+```
+
+# Step 3 Check Topics
+
+```bash
+ros2 topic list
+```
