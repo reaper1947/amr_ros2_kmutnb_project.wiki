@@ -1,33 +1,72 @@
-# ROS2 Mobile Robot Simulation
+# ROS2 Mobile Robot Simulation (SLAM + Navigation2)
 
-This project provides a complete ROS2 simulation environment for a differential drive mobile robot.  
-It demonstrates the full robotics pipeline including:
+This repository provides a complete ROS2 simulation environment for a differential drive mobile robot.
+
+The system demonstrates the full robotics pipeline including:
 
 - Gazebo simulation
-- Robot modeling using URDF
+- Robot modeling using URDF/Xacro
+- Motor control using ros2_control
 - SLAM mapping
 - Localization
 - Autonomous navigation using Navigation2
+- Visualization using RViz
 
-The system is designed for educational purposes and provides a reference implementation of a ROS2 navigation stack.
+The package name used in this project is:
 
----
-
-## Main Features
-
-- Differential drive mobile robot
-- LiDAR sensor simulation
-- SLAM mapping using slam_toolbox
-- Localization using AMCL
-- Autonomous navigation using Navigation2
-- Gazebo simulation environment
-- RViz visualization
+robot_kmutnb
 
 ---
 
-## Software Stack
+# System Architecture
 
-The system is built using:
+The robot system follows the pipeline below.
+
+Navigation2
+│
+│ publish velocity command
+▼
+cmd_vel
+│
+▼
+diff_drive_controller
+│
+▼
+Gazebo physics simulation
+│
+▼
+Robot movement
+│
+▼
+Sensors (LiDAR + Odometry)
+│
+▼
+SLAM / Localization
+│
+▼
+Map + Robot Pose
+
+---
+
+# Package Structure
+
+robot_kmutnb
+
+├── config  
+├── description  
+├── launch  
+├── meshes  
+├── worlds  
+├── scripts  
+
+├── package.xml  
+└── CMakeLists.txt
+
+---
+
+# Software Stack
+
+This project uses the following software:
 
 - ROS2
 - Gazebo
