@@ -33,7 +33,6 @@ test_arena.world
 
 ---
 
-```markdown
 # Running the Robot Simulation
 
 This simulation uses Gazebo.
@@ -46,3 +45,4 @@ Open terminal.
 
 ```bash
 ros2 launch robot_kmutnb launch_sim.launch.py
+```
