@@ -83,4 +83,4 @@ Example output
 ```bash
 ros2 topic list
 ```
-Then you can go to  [Navigation2](https://github.com/reaper1947/amr_ros2_kmutnb_project/Navigation2) page
+Then you can go to  [Navigation2](https://github.com/reaper1947/amr_ros2_kmutnb_project/wiki/Navigation2-(nav2)) page
