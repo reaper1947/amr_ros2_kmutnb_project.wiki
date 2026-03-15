@@ -60,8 +60,8 @@ ros2 launch robot_kmutnb navigation_launch.py use_sim_time:=true
 Open Rviz at /config/run.rviz and fix frame to map then YES! you can use nav2 and your simulation 
 
 <img width="1858" height="500" alt="image" src="https://github.com/user-attachments/assets/9f9ddcf3-04b5-453d-8b1c-cf1155eea9e5" />
+<img width="1858" height="500" alt="image" src="https://github.com/user-attachments/assets/9ccbdace-f716-4c1f-9a58-7769cd069d0c" />
 
-<img width="1858" height="500" alt="image" src="https://github.com/user-attachments/assets/86975ad2-0632-4d43-8dc1-f21186e6c626" />
 
 # Step 2 Check Running Nodes
 
